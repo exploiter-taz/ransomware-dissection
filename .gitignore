@@ -1,0 +1,23 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+
+# Binaries — never commit compiled samples
+*.dll
+*.sys
+*.bin
